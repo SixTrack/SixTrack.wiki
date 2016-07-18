@@ -1,6 +1,20 @@
 # Release tags
 
-When announcing a new SixTrack version, the commit should be tagged with the version number i.e. "v4.5.123" and the correct date.
+When announcing a new SixTrack version, the commit should be tagged with the version number i.e. "v4.5.123" and the correct date. The (tags are found here)[https://github.com/SixTrack/SixTrack/releases].
+
+Note the format of each tag:
+```Version 4.5.123:
+ * Features
+ * Bugfixes
+ * etc.
+```
+
+When adding a tag to a release which covers multiple commits in `master`, be sure to mention all the changes, not just those in the release you are tagging.
+
+To add a tag to a commit:
+ 1. `git tag -a "v4.5.123" SHASUM_OF_THE_COMMIT`
+ 2. Type in the text of the tag
+ 3. `git push origin v4.5.123`
 
 ## Setting or fixing the date of a tag
 To fix the date on a committed release, please see http://stackoverflow.com/questions/21738647/change-date-of-git-tag-or-github-release-based-on-it
