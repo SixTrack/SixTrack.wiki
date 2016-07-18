@@ -47,4 +47,4 @@ done
 git push --tags --force
 ```
 
-One may of course drop the loop and use it on a single `$tag`, and drop the `--force` push, if one does this before pushing the tag.
+One may of course drop the loop and use it on a single `$tag`, and drop the `--force` push, if one does this before pushing the tag. NOTE: The script above removes any "commit message" for the tag, but this can be added afterwards using the GitHub GUI.
