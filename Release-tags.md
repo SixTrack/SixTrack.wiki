@@ -3,7 +3,8 @@
 When announcing a new SixTrack version, the commit should be tagged with the version number i.e. "v4.5.123" and the correct date. The (tags are found here)[https://github.com/SixTrack/SixTrack/releases].
 
 Note the format of each tag:
-```Version 4.5.123:
+```
+Version 4.5.123:
  * Features
  * Bugfixes
  * etc.
