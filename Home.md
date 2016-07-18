@@ -13,3 +13,6 @@ For documentation on how to use SixTrack, please see:
 You may also be interested in:
  * The [developer TWIKI](https://twiki.cern.ch/twiki/bin/view/LHCAtHome/SixTrack), especially the [programmer's manual](https://twiki.cern.ch/twiki/bin/view/LHCAtHome/SixTrackDoc)
  * The [CERN SixTrack Webpage](http://sixtrack.web.cern.ch/SixTrack/)
+
+Notes useful for the maintainers:
+ * [Release-tags](https://github.com/SixTrack/SixTrack/wiki/Release-tags)
