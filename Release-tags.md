@@ -1,6 +1,9 @@
 # Release tags
 
-When announcing a new SixTrack version, the commit should be tagged with the version number i.e. "v4.5.123" and the correct date. To fix the date on a committed release, please see http://stackoverflow.com/questions/21738647/change-date-of-git-tag-or-github-release-based-on-it
+When announcing a new SixTrack version, the commit should be tagged with the version number i.e. "v4.5.123" and the correct date.
+
+## Setting or fixing the date of a tag
+To fix the date on a committed release, please see http://stackoverflow.com/questions/21738647/change-date-of-git-tag-or-github-release-based-on-it
 
 Personally, I found this snippet of BASH code very useful:
 ```
@@ -29,4 +32,4 @@ done
 git push --tags --force
 ```
 
-One may of course use it on a single tag, and drop the `--force` push, if one does this before committing the tag.
+One may of course drop the loop and use it on a single `$tag`, and drop the `--force` push, if one does this before pushing the tag.
