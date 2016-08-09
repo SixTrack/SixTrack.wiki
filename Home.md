@@ -16,3 +16,13 @@ You may also be interested in:
 
 Notes useful for the maintainers:
  * [Release-tags](https://github.com/SixTrack/SixTrack/wiki/Release-tags)
+
+Other publications:
+ * [A symplectic six-dimensional thin-lens formalism for tracking](https://cds.cern.ch/record/281283) by G. Ripken and F. Schmidt, CERN SL report, 1995
+ * [Construction of nonlinear symplectic six-dimensional thin-lens maps by exponentiation](https://cds.cern.ch/record/290467) by K. Heinemann, G. Ripken and F. Schmidt, 1995
+ * [Particle Tracking in Circular Accelerators Using the Exact Hamiltonian in SixTrack](http://cds.cern.ch/record/1642385) by Mattias Fjellstrom, Master's thesis, 2013
+
+(more to be filled out)
+ 
+Presentations:
+ * (to be filled out)
