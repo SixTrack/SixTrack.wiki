@@ -47,4 +47,6 @@ done
 git push --tags --force
 ```
 
-One may of course drop the loop and use it on a single `$tag`, and drop the `--force` push, if one does this before pushing the tag. NOTE: The script above removes any "commit message" for the tag, but this can be added afterwards using the GitHub GUI.
+One may of course drop the loop and use it on a single `$tag`, and drop the `--force` push, if one does this before pushing the tag. NOTE: The script above removes any "commit message" for the tag, but this can be added afterwards using the GitHub GUI. To do this, simply set the tag variabe (i.e. `tag=v4.5.14` if this is the tag you want to modify) and then run the two commands inside the loop (copy-paste into terminal).
+
+In order to push the new tags, use `git push --follow-tags`.
