@@ -2,7 +2,7 @@
 
 When announcing a new SixTrack version, the commit should be tagged with the version number i.e. "v4.5.123" and the correct date. The [tags are found here](https://github.com/SixTrack/SixTrack/releases).
 
-Note the format of each tag:
+Note the format of each tag/release note:
 ```
 Version 4.5.123:
  * Features
@@ -17,10 +17,18 @@ To add a tag to a commit:
  2. Type in the text of the tag
  3. `git push origin v4.5.123`
 
+To get the date correctly, use the inner part of the loop written below, i.e.:
+```
+tag=v4.5.123
+COMMIT_HASH=$(git rev-list -1 $tag)
+GIT_COMMITTER_DATE="$(git show $COMMIT_HASH --format=%aD | head -1)" git tag -a -f $tag -m"$tag" $COMMIT_HASH
+```
+Do this before pushing the tag.
+
 ## Setting or fixing the date of a tag
 To fix the date on a committed release, please see http://stackoverflow.com/questions/21738647/change-date-of-git-tag-or-github-release-based-on-it
 
-Personally, I found this snippet of BASH code very useful:
+Personally, I found this snippet of BASH code very useful - but **DO NOT RUN THE FULL LOOP AS IT WILL OVERWRITE ALL TAGS, AND PROBABLY DELETE ALL RELEASE NOTES**:
 ```
 # Loop over tags
 git tag -l | while read -r tag
