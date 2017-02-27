@@ -26,14 +26,14 @@
 
 * Commit changes and/or merge from upstream
 
-       git merge master
-       < make modifications>
-       git add ...
-       git commit ...
+        git merge master
+        < make modifications>
+        git add ...
+        git commit ...
 
 * Push commits to origin
 
-       git push
+        git push
 
 * Create pull request
 
