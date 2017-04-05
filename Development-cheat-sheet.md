@@ -39,6 +39,7 @@
 * Create pull request from the website
 * Delete feature branch
 
-
+        git push origin --delete <branch_name>
+        git branch -d <branch_name>
 
 
