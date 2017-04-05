@@ -36,7 +36,8 @@
 
         git push
 
-* Create pull request
+* Create pull request from the website
+* Delete feature branch
 
 
 
