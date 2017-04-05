@@ -22,10 +22,11 @@
 * Create local branch and origin/branch
 
         git checkout -b feature_x
-        git push --set-upstream origin update_physics_manual
+        git push --set-upstream origin feature_x
 
 * Commit changes and/or merge from upstream
 
+        git checkout feature_x
         git merge master
         < make modifications>
         git add ...
