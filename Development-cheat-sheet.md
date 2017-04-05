@@ -21,14 +21,14 @@
 
 * Create local branch and origin/branch
 
-        git checkout -b feature_x
-        git push --set-upstream origin feature_x
+        git checkout -b feature_branch
+        git push --set-upstream origin feature_branch
 
 * Commit changes and/or merge from upstream
 
-        git checkout feature_x
+        git checkout feature_branch
         git merge master
-        < make modifications>
+        < make modifications >
         git add ...
         git commit ...
 
@@ -36,10 +36,11 @@
 
         git push
 
-* Create pull request from the website
+* Create pull request from the website and wait until is merged
 * Delete feature branch
 
-        git push origin --delete <branch_name>
-        git branch -d <branch_name>
+        git branch -d <feature_branch>
+        git push origin --delete <feature_branch>
+        
 
 
