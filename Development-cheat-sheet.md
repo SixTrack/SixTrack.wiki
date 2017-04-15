@@ -53,6 +53,10 @@ The recipient (e.g. kyrsjo ) has to allow  maintainers  to push in the pull requ
        git push --set-upstream kyrsjo BEAMBEAM-EXP
 
 
- 
+ # Perform tests
+
+      cmake_six BUILD_TESTING
+      cd *TESTING* #see last line
+      ctest -R regexp
 
 
