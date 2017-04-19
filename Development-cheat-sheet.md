@@ -59,6 +59,6 @@ Make sure you are in SixTrack directory
       
       ./cmake_six BUILD_TESTING
       cd *TESTING* #see last line
-      ctest -R regexp
+      ctest -R <regexp>
 
 
