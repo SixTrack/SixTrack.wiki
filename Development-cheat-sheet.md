@@ -19,14 +19,15 @@
         git merge upstream/master
         git push
 
-* Create local branch and origin/branch
+* Create local branch (named e.g. "fix_bug")  and add it to origin
 
-        git checkout -b feature_branch
-        git push --set-upstream origin feature_branch
+        export BRANCH="fix_bug"
+        git checkout -b $BRANCH
+        git push --set-upstream origin $BRANCH
 
 * Commit changes and/or merge from upstream
 
-        git checkout feature_branch
+        git checkout $BRANCH
         git merge master
         < make modifications >
         git add ...
@@ -39,8 +40,8 @@
 * Create pull request from the website and wait until is merged
 * Delete feature branch
 
-        git branch -d <feature_branch>
-        git push origin --delete <feature_branch>
+        git branch -d $BRANCH
+        git push origin --delete $BRANCH
         
 # Contribute to someone else's pull request
 
@@ -59,6 +60,7 @@ Make sure you are in SixTrack directory
       
       ./cmake_six BUILD_TESTING
       cd *TESTING* #see last line
+      ls SixTest #see available tests
       ctest -R <regexp>
 
 
