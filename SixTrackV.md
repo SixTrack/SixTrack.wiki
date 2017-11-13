@@ -7,6 +7,7 @@ Version 5.0.0:
 
 
 # Frozen, please do not touch in MASTER:
- - FMA: Moved into new file (Kyrre)
- - Collimation: Reflowed, significant changes to common blocks, made into a module (James & Kyrre)
- - CRLIBM: Interface completely changed (Kyrre)
+ * FMA: Moved into new file (Kyrre)
+ * DUMP: : Moved into new file (Kyrre)
+ * Collimation: Reflowed, significant changes to common blocks, made into a module (James, Kyrre)
+ * CRLIBM: Interface completely changed -- see bouncy_castle.s90 (Kyrre)
