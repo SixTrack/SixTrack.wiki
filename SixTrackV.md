@@ -12,7 +12,7 @@ Version 5.0.0:
  * Testing -- needs better coverage in MASTER first, then see that this still works with current version and WHERE and WHY it breaks.
  * Benchmarks -- How much faster, where is it faster
  * Synchrotron radiation?
- * Update CRLIBM
+ * Update CRLIBM to newest version.
 
 Features to possibly remove:
  * BPM (check with Rogelio)
@@ -25,3 +25,4 @@ Features to possibly remove:
  * DUMP: : Moved into new file (Kyrre)
  * Collimation: Reflowed, significant changes to common blocks, made into a module (James, Kyrre)
  * CRLIBM: Interface completely changed -- see bouncy_castle.s90 (Kyrre)
+ * Postprocessing code: Moved to a different file.
