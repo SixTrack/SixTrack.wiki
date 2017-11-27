@@ -13,12 +13,13 @@ Version 5.0.0:
  * Benchmarks -- How much faster, where is it faster
  * Synchrotron radiation?
  * Update CRLIBM to newest version.
+ * Ion tracking merging (to be started).
+ * Crystals merging (contact Daniele) to be started.
 
 Features to possibly remove:
- * BPM (check with Rogelio)
- * TIME (crude DYNK for MULTIPOLE)
- * RHIC collimation stuff (Talk with Miriam and GRD)
- * BNL elens (Miriam and GRD)
+ * BPM (check with Rogelio) (to be discussed at the section meeting)
+ * TIME (crude DYNK for MULTIPOLE) (agreed)
+ * RHIC collimation stuff and BNL elens (Talk with GRD and Miriam)
 
 # Frozen, please do not touch in MASTER:
  * FMA: Moved into new file (Kyrre)
