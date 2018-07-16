@@ -59,7 +59,9 @@ Make sure you are in SixTrack directory
       
       ./cmake_six BUILD_TESTING
       cd build/*BUILD_TESTING* #see last line
-      ls test #see available tests
-      ctest -R <regexp>
+      ctest --print-labels # see available labels
+      ctest -L fast #execute fast tests
+      ctest -N #see available tests
+      ctest -R "beam-HO.*" # run test starting with name "beam-HO" 
 
 
