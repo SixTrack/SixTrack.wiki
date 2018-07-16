@@ -39,8 +39,8 @@
 * Create pull request from the website and wait until is merged
 * Delete feature branch
 
-        git branch -d $BRANCH
-        git push origin --delete $BRANCH
+        git branch -d "fix_bug"
+        git push origin --delete "fix_bug"
         
 # Contribute to someone else's pull request
 
