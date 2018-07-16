@@ -21,13 +21,12 @@
 
 * Create local branch (named e.g. "fix_bug")  and add it to origin
 
-        export BRANCH="fix_bug"
-        git checkout -b $BRANCH
-        git push --set-upstream origin $BRANCH
+        git checkout -b "fix_bug"
+        git push --set-upstream origin "fix_bug"
 
 * Commit changes and/or merge from upstream
 
-        git checkout $BRANCH
+        git checkout "fix_bug"
         git merge master
         < make modifications >
         git add ...
@@ -45,7 +44,7 @@
         
 # Contribute to someone else's pull request
 
-The recipient (e.g. kyrsjo ) has to allow  maintainers  to push in the pull request
+The recipient (e.g. kyrsjo ) has to allow maintainers to push in the pull request
 
        git remote add kyrsjo git@github.com:kyrsjo/SixTrack.git
        git fetch kyrsjo
