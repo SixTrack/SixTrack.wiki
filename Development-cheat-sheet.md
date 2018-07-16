@@ -59,7 +59,7 @@ Make sure you are in SixTrack directory
       
       ./cmake_six BUILD_TESTING
       cd build/*BUILD_TESTING* #see last line
-      ls SixTest #see available tests
+      ls test #see available tests
       ctest -R <regexp>
 
 
