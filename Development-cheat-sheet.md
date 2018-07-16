@@ -58,7 +58,7 @@ The recipient (e.g. kyrsjo ) has to allow maintainers to push in the pull reques
 Make sure you are in SixTrack directory
       
       ./cmake_six BUILD_TESTING
-      cd *TESTING* #see last line
+      cd build/*BUILD_TESTING* #see last line
       ls SixTest #see available tests
       ctest -R <regexp>
 
