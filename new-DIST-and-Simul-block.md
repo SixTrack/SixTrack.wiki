@@ -15,38 +15,9 @@ New **DIST** and **SIMUL** block will replace INIT, SYNC, HION, DIST because par
 
 Additionally DUMP should add a method to add the fort.90-59 used by postpr and particle distributions reusable by DIST.
 
-```
-TRACKING PARAMETERS-----------------------------------------------------
-100000 0 30 2.24807 2.69768 0 1
-1 1 0 1 2
-0 0 1 1 1000 50000 2
-NEXT
-INITIAL COORDINATES-----------------------------------------------------
-        2 0. 0. 0.333332 0
-        0.
-        0.
-        0.
-        0.
-        0.
-        0.00027
-        .000001
-        0.
-        0.
-        0.
-        0.
-        0.00027
-        36900000.0
-        36900000.0
-        36900000.0
-
-SYNCHROTRON OSCILLATIONS--------'PLACE AFTER TRACKING PARAMETERS'-------
-      35640 .000347 16. 0. 26658.883200 938.272013 1 [only mass needed]
-      1.       1.
-HION
-208 82 193.687690162648
-NEXT
-```
-
+## new ideas to be discussed
+* allow multiple dist block with subsample keyword rather than multiple SUBSAMPLE block in an unique DIST block
+* Format defined by a list of columns name, such as "X_mm, PX, Y_m, JY_sigma, PHIY_degree, SIGMA_mm, ENERGY_GeV, PC_ev"
 
 
 ## Main Features SIMUL block
