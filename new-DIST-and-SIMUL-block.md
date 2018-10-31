@@ -1,5 +1,3 @@
-
-
 # `DIST` block + `SIMUL` block
 
 Discussion in GitHub
@@ -13,19 +11,14 @@ Discussion in GitHub
 
 New **DIST** and **SIMUL** block will replace INIT, SYNC, HION, DIST because parameters are all scattered and often redudantant.
 
-Additionally DUMP should add a method to add the fort.90-59 used by postpr and particle distributions reusable by DIST.
+The input will have `keyword[unit]=value` wherever possible. Unit will always be explicit with no default to be more future proof.
 
-## new ideas to be discussed
-* allow multiple dist block with subsample keyword rather than multiple SUBSAMPLE block in an unique DIST block
-* Format defined by a list of columns name, such as "X_mm, PX, Y_m, JY_sigma, PHIY_degree, SIGMA_mm, ENERGY_GeV, PC_ev"
+Additionally DUMP should add a method to add the fort.90-59 used by postpr (if new postpr will not be ready) and particle distributions reusable by DIST.
 
 
 ## Main Features SIMUL block
-*  simulation: turns, total particle [1]
-*  reference particle: mass, charge, A,Z, momentum [1]
-
-[1] could to DIST block instead
-
+*  simulation: turns, total particle
+*  reference particle: mass, charge, A,Z, momentum
 
 ## Main Features DIST block
 * input used by distribution generator:
@@ -52,26 +45,53 @@ Additionally DUMP should add a method to add the fort.90-59 used by postpr and p
 
 * have a dump of tracked beam at the end of computation, fully compatible with `DIST`;
 
+##  Column names
+
+| name | units | Description |
+|----- | ----  | ----------- |
+| X,Y  | m,mm  | Physical transverse coordinates | 
+| XN,YN  | sigma  | Linearly normalized coordinates | 
+| JX,JY  | sigma^2  | Amplitudes x=sqrt(2J_x\betx)cos(phix+mux)... emittance=<J_x>| 
+| AX,AY  | sigma  | Amplitudes A_x=sqrt(2Jx)... | 
+| PHIX,PHIY  | rad, degree  | Phase x=sqrt(2J_x\betx)cos(phix+mux)... |
+| SIGMA  | m, mm | sigma=s-beta0 c t (SIXTRACK)|
+| TAU  | m, mm | tau=s/beta0-c t  (MADX T)|
+| ZETA | m, mm | zeta=beta(s/beta0-c t)  conjugate with delta (SIXTRACK DA)|
+| DELTA | m,1| | delta = (P-P0)/P0|
+| PTAU  | m, mm | pt=(E-E0)/P0c  (MADX PT)|
+| ENERGY | ev,keV,Mev,Gev| |
+| P0C | ev,keV,Mev,Gev| |
+| KINETIC | ev,keV,Mev,Gev| |
+| MASS0|  ev,keV,Mev,Gev| Reference mass |
+| CHARGE0|  ev,keV,Mev,Gev| Reference charge |
+| MASS0|  ev,keV,Mev,Gev| Reference mass |
+
+
+
+
 ## Mockup user interface
+
 
 ```
 SIMULATION
-TRACK turns, number_of_particle
-REFERENCE mass, charge, A,Z, momentum
+TURNS=<turns>
+PARTICLES=<number_of_particle>
+REFERENCE MASS0=<value> CHARGE0=<value> A=value Z=<value> momentum=<value>
 NEXT
 
 DISTRIBUTION
-//INPUT PARAMETERS
-EMITTANCE   1           1.3903e-6
-EMITTANCE   2           1.3903e-6
-EMITTANCE   3           2.5E-09
-TWISS      betx, bety, ...
-ONETURNMAP r11,r12...
+//OPTIONAL INPUT PARAMETERS
+//EMITTANCE MODE  VALUE UNIT
+EMITTANCE   1           1.3903e-6  [mm]// or [m]
+EMITTANCE   2           1.3903e-6  [mm]// or [m]
+EMITTANCE   3           2.5E-09  [eVs] // 
+TWISS      betx[m]=123, bety[m]=1354., ...       // 
+ONETURNMAP r11,r12...   //
 AMATRIX    b11,a11,b12,a12...
-CLOSEDORBIT (ADDED| x xp y yp ...)
+CLOSEDORBIT (ADDED| X[mm] xp[m] y[mm] yp[m] ...)
 BACKTRACK S (EXACT|EXPANDED)
 DUMP FILENAME (BINARY|ASCII, NORMALIZED, PHYSICAL)
-FORMAT format // can put column names 
+FORMAT format // column names 
 READ filename // take priority over degree of freedom
 // DISTRIBUTION TYPE
 FRACTION  fraction
@@ -83,6 +103,8 @@ XP ....
 CUT [X,Y,...., JX,JY[sigma]] min max....
 NEXT
 ```
+
+
 
 ## Example 1 (DA calculations)
 
