@@ -62,12 +62,14 @@ Additionally DUMP should add a method to add the fort.90-59 used by postpr (if n
 | ENERGY | ev,keV,Mev,Gev| |
 | P0C | ev,keV,Mev,Gev| |
 | KINETIC | ev,keV,Mev,Gev| |
+| MASS|  ev,keV,Mev,Gev| mass |
+| CHARGE|  e | charge |
+| A|  da| Atomic mass |
+| Z|  da| Atomic number |
 | MASS0|  ev,keV,Mev,Gev| Reference mass |
-| CHARGE0|  ev,keV,Mev,Gev| Reference charge |
-| MASS0|  ev,keV,Mev,Gev| Reference mass |
-
-
-
+| CHARGE0|  e | Reference charge |
+| A0|  da| Reference Atomic mass |
+| Z0|  da| Reference Atomic number |
 
 ## Mockup user interface
 
