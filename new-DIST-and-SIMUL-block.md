@@ -24,24 +24,24 @@ Additionally DUMP should add a method to add the fort.90-59 used by postpr (if n
 * input used by distribution generator:
     * Optics parameter taken from SixTrack for matched beams
     * Optics provided by user for mis-matched beams:
-        * twiss parameter (possibly uncoupled E-T or M-R)
-        * A-matrix (`tas` in SixTrack)
-        * one-turn-matrix (to be normalized by SixTrack internally);
-    * Closed orbit
-    * Dump output in a file
+        * twiss parameter (possibly uncoupled E-T or M-R) [uncouple done]
+        * A-matrix (`tas` in SixTrack) [to write a Fotran function to pass tas in SI units to C and use that in C]
+        * one-turn-matrix (to be normalized by SixTrack internally) [to write a Fortran that takes one-turn map an d use the internal SixTrack routines to get A-matrix (tas)]
+    * Closed orbit [done]
+    * Dump output in a file [to be done and coordinate between SixTrack, Kyrre and SixTrackLib]
 * distribution types:
     * List of subsamples (fraction of total particles)
     * For each degree-of-freedom different distribution
-        * linear scans
-        * Gaussian distribution
-        * Uniform distribution
-        * Matched using linear optics parameters
-        * Matched using Hamiltonian (for long. space) 
-        * from file physical (binary/ascii)
-        * from file normalized (binary/ascii)
+        * Linear scans [done in amplitude in unit of sqrt(emittance/2) at constant angle] 
+        * Gaussian distribution [see with Laurie]
+        * Uniform distribution [see with Laurie]
+        * Matched using linear optics parameters [see with Laurie]
+        * Matched using Hamiltonian (for long. space) [see with Laurie]
+        * from file physical (binary/ascii) [to be done see above]
+        * from file normalized (binary/ascii) [to be done see above]
         * KV?, q-Gaussian
-    * and a possible cut
-    * Or a single file including all particles.
+    * and a possible cut [to be done]
+    * Or a single file including all particles [to be done]
 
 * have a dump of tracked beam at the end of computation, fully compatible with `DIST`;
 
